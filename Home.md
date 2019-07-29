@@ -1,5 +1,5 @@
 # Welcome to the miniature-metropolises wiki!
----
+
 ## Idea
 - Store game state in db and broadcast it to all players after each move/when relevant.
 - Game client sends a players move to the server which then computes the new game state.
