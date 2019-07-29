@@ -22,5 +22,10 @@
   - build: broadcast game state after all players have finished building any building(s) they want
   - end: Clean up
 
+## JS Fiddles
+Game component prototypes:
+- https://jsfiddle.net/nickng/4naLe160/
+- https://jsfiddle.net/nickng/3bLz4v90/
+
 ## Technologies
 TBC
